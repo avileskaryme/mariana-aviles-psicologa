@@ -1,0 +1,1228 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Mariana Aviles Aguirre — Psicóloga</title>
+    <meta name="description" content="Intensivo de fin de año con la psicóloga Mariana Aviles Aguirre: 3 sesiones para soltar, sostener y sembrar tu 2027. Individual o con tu grupo de amigas. Ciudad de México y en línea." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Public+Sans:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#ffffff;
+        --surface:#ffffff;
+        --surface-2:#f8f3ea;
+        --ink:#3a1c1e;
+        --ink-soft:#735055;
+        --coral:#ee4b2e;
+        --coral-deep:#cf3a20;
+        --burgundy:#c8102e;
+        --burgundy-deep:#9c0b23;
+        --royal:#1e3fc2;
+        --royal-deep:#162e8f;
+        --gulf:#2a4b4f;
+        --gulf-deep:#1d3539;
+        --gulf-soft:#dfecea;
+        --yellow:#ebc34e;
+        --yellow-soft:#fdf6d3;
+        --sky:#bfd9f2;
+        --sky-soft:#e8f1fc;
+        --pink:#f2a0bc;
+        --pink-soft:#fde8ef;
+        --pine:#c8102e;
+        --pine-deep:#9c0b23;
+        --terra:#ee4b2e;
+        --terra-soft:#fde3d9;
+        --gold:#1e3fc2;
+        --line:#eee0cb;
+        --chip:#f8f3ea;
+        --shadow:0 10px 28px rgba(42,75,79,.08);
+        --radius:18px;
+        --hand:"Patrick Hand", "Segoe Print", cursive;
+        --paper:#ffffff;
+        --paper-line:#b9cff0;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#1e1418;
+          --surface:#2a1d22;
+          --surface-2:#33242a;
+          --ink:#fff3e2;
+          --ink-soft:#dbbfc0;
+          --coral:#ff7a5c;
+          --coral-deep:#e85a3e;
+          --burgundy:#fb5e6e;
+          --burgundy-deep:#3a0a13;
+          --royal:#8aa8ff;
+          --royal-deep:#b9c8ff;
+          --gulf:#8fc0c6;
+          --gulf-deep:#12262a;
+          --gulf-soft:#23393d;
+          --yellow:#f0cd65;
+          --yellow-soft:#3f3517;
+          --sky:#3d4a6b;
+          --sky-soft:#2b344c;
+          --pink:#e58ab0;
+          --pink-soft:#3d2531;
+          --pine:#ef5f74;
+          --pine-deep:#3a0a13;
+          --terra:#ff7a5c;
+          --terra-soft:#40251f;
+          --gold:#8aa8ff;
+          --line:#4a3438;
+          --chip:#332631;
+          --shadow:0 18px 40px rgba(0,0,0,.5);
+          --paper:#2a2026;
+          --paper-line:#465a82;
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+      body{
+        margin:0;background:var(--bg);color:var(--ink);
+        font-family:"Public Sans",system-ui,sans-serif;
+        font-size:17px;line-height:1.6;
+        overflow-x:clip;
+        -webkit-tap-highlight-color:transparent;
+      }
+      section[id],header[id]{scroll-margin-top:96px}
+      :focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+      .mobile-cta{display:none}
+      h1,h2,h3,.serif{font-family:"Spectral",Georgia,serif;line-height:1.15;margin:0;color:var(--gulf)}
+      p{margin:0}
+      img{max-width:100%;display:block}
+      a{color:var(--pine)}
+      button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{font:inherit}
+      button,select,summary,input,textarea{min-height:2.75rem}
+      .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+      /* ---------- nav ---------- */
+      nav{
+        position:sticky;top:0;z-index:50;
+        background:color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter:blur(10px);
+        border-bottom:1px solid var(--line);
+      }
+      .nav-in{display:flex;align-items:center;gap:14px;padding:10px 20px;max-width:1120px;margin:0 auto;flex-wrap:wrap}
+      .brand{font-family:"Spectral",serif;font-weight:700;font-size:1.12rem;color:var(--ink);text-decoration:none;line-height:1.2}
+      .brand small{display:block;font-family:"Public Sans",sans-serif;font-weight:600;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+      .nav-links{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+      .nav-links a{color:var(--ink-soft);text-decoration:none;font-size:.92rem;font-weight:600;padding:10px 10px;border-radius:10px}
+      .nav-links a:hover{color:var(--pine);background:var(--chip)}
+      .btn{
+        display:inline-flex;align-items:center;justify-content:center;gap:8px;
+        background:var(--pine);color:#fff !important;border:0;border-radius:999px;
+        padding:12px 22px;font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none;
+        transition:transform .15s ease, background .15s ease;
+      }
+      .btn:hover{background:var(--pine-deep)}
+      .btn.terra{background:var(--terra)}
+      .btn.terra:hover{background:var(--coral-deep)}
+      @media (prefers-color-scheme: dark){ .btn.terra:hover{background:#c93a20} }
+      .btn.ghost{background:transparent;color:var(--pine) !important;border:2px solid var(--pine)}
+      .btn.ghost:hover{background:var(--chip)}
+      .btn:active{transform:scale(.98)}
+
+      /* ---------- hero ---------- */
+      .hero{padding:76px 0 56px}
+      .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+      .place-tag{
+        display:inline-flex;gap:8px;align-items:center;background:transparent;color:var(--burgundy);
+        border:1px solid var(--line);
+        font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+        padding:7px 14px;border-radius:999px;margin-bottom:24px;
+      }
+      .hero h1{font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:600;letter-spacing:-.01em}
+      .hero h1 em{font-style:italic;color:var(--terra)}
+      .hero .lede{margin-top:18px;font-size:1.13rem;color:var(--ink-soft);max-width:34rem}
+      .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+      .hero-facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px}
+      .hero-facts div{border-left:3px solid var(--yellow);padding-left:12px}
+      .hero-facts b{display:block;font-family:"Spectral",serif;font-size:1.25rem}
+      .hero-facts span{font-size:.85rem;color:var(--ink-soft)}
+      .hero-photo{position:relative}
+      .hero-photo img{border-radius:20px;box-shadow:none;aspect-ratio:5/4.4;object-fit:cover;width:100%}
+      .hero-card{
+        position:absolute;left:-14px;bottom:22px;background:var(--surface);border:1px solid var(--line);
+        border-radius:14px;box-shadow:var(--shadow);padding:14px 18px;max-width:250px;
+      }
+      .hero-card b{font-family:"Spectral",serif;font-size:1.02rem;display:block}
+      .hero-card span{font-size:.85rem;color:var(--ink-soft)}
+
+      /* ---------- sections ---------- */
+      section{padding:84px 0}
+      .kicker{font-weight:700;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin-bottom:14px}
+      .sec-head{max-width:42rem}
+      .sec-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:600}
+      .sec-head p{margin-top:14px;color:var(--ink-soft);font-size:1.05rem}
+
+      /* ---------- manifiesto ---------- */
+      .manifesto{padding:88px 0 80px}
+      .manifesto-in{max-width:52rem;margin:0 auto;text-align:center}
+      .manifesto .kicker{color:var(--burgundy)}
+      .manifesto blockquote{
+        margin:0;font-family:"Spectral",Georgia,serif;
+        font-size:clamp(1.7rem,3.8vw,2.55rem);line-height:1.3;font-weight:500;color:var(--gulf);
+      }
+      .manifesto blockquote em{font-style:italic;color:var(--terra)}
+      .manifesto .m-sub{
+        margin:26px auto 0;max-width:38rem;color:var(--ink-soft);font-size:1.08rem;line-height:1.7;
+      }
+      .manifesto .m-sub strong{color:var(--ink)}
+      .manifesto .m-pillars{
+        display:grid;grid-template-columns:repeat(3,1fr);gap:28px;
+        margin-top:48px;padding-top:32px;border-top:1px solid var(--line);text-align:left;
+      }
+      .manifesto .m-pillars b{
+        display:block;font-family:"Spectral",serif;font-size:1.08rem;color:var(--gulf);margin-bottom:6px;
+      }
+      .manifesto .m-pillars b i{
+        font-style:normal;display:inline-block;width:9px;height:9px;border-radius:50%;
+        background:var(--terra);margin-right:9px;vertical-align:2px;
+      }
+      .manifesto .m-pillars div:nth-child(2) b i{background:var(--royal)}
+      .manifesto .m-pillars div:nth-child(3) b i{background:var(--yellow)}
+      .manifesto .m-pillars span{font-size:.94rem;color:var(--ink-soft)}
+      .manifesto .m-hand{
+        margin-top:44px;font-family:var(--hand);font-size:2.35rem;font-weight:600;color:var(--terra);line-height:1.1;
+      }
+      .manifesto .m-hand-sub{
+        margin-top:38px;font-family:var(--hand);font-size:1.8rem;font-weight:600;color:var(--gulf);line-height:1.15;
+      }
+      /* Los dibujos de Mariana viven como fondo: atmósfera, no galería.
+         Sus personajes acompañan en silencio — para que cada quien se reconozca en alguno. */
+      .has-art{position:relative;overflow:hidden}
+      .has-art .wrap{position:relative;z-index:1}
+      .art-bg{
+        position:absolute;z-index:0;pointer-events:none;background-repeat:no-repeat;
+        filter:saturate(1.18) contrast(1.07);
+      }
+      .art-bg--personajes{
+        left:-12px;bottom:-6px;width:min(540px,66vw);height:78%;
+        background-image:url("assets/cuaderno-personajes.jpg");
+        background-size:cover;background-position:center 30%;
+        opacity:.55;
+        -webkit-mask-image:linear-gradient(to right, #000 60%, transparent 97%),linear-gradient(to top, #000 70%, transparent 99%);
+        -webkit-mask-composite:source-in;
+        mask-image:linear-gradient(to right, #000 60%, transparent 97%),linear-gradient(to top, #000 70%, transparent 99%);
+        mask-composite:intersect;
+      }
+      .art-bg--rojo{
+        top:-6px;right:-12px;width:min(520px,64vw);height:70%;
+        background-image:url("assets/cuaderno-rojo.jpg");
+        background-size:cover;background-position:center 42%;
+        opacity:.5;
+        -webkit-mask-image:linear-gradient(to left, #000 58%, transparent 97%),linear-gradient(to bottom, #000 68%, transparent 99%);
+        -webkit-mask-composite:source-in;
+        mask-image:linear-gradient(to left, #000 58%, transparent 97%),linear-gradient(to bottom, #000 68%, transparent 99%);
+        mask-composite:intersect;
+      }
+      @media (prefers-color-scheme: dark){
+        .art-bg--personajes{opacity:.36}
+        .art-bg--rojo{opacity:.3}
+      }
+      @media (max-width:900px){
+        /* En móvil el texto ocupa todo el ancho: el arte se mantiene
+           claramente visible en los bordes, sin tapar la lectura. */
+        .art-bg--personajes{opacity:.4}
+        .art-bg--rojo{opacity:.36}
+      }
+      @media (max-width:900px) and (prefers-color-scheme: dark){
+        .art-bg--personajes{opacity:.27}
+        .art-bg--rojo{opacity:.23}
+      }
+      .book-note{
+        margin-top:16px;font-family:var(--hand);font-size:1.8rem;font-weight:600;
+        color:var(--terra);line-height:1.15;
+      }
+      @media (max-width:900px){
+        .manifesto .m-pillars{grid-template-columns:1fr}
+      }
+
+      .sessions{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+      .session{
+        background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+        padding:32px 28px;position:relative;overflow:hidden;
+      }
+      .session::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--terra)}
+      .session:nth-child(2)::before{background:var(--gold)}
+      .session:nth-child(3)::before{background:var(--gulf)}
+      .session .num{
+        font-family:"Spectral",serif;font-size:.95rem;font-weight:700;color:var(--terra);
+        letter-spacing:.1em;text-transform:uppercase;
+      }
+      .session:nth-child(2) .num{color:var(--gold)}
+      .session:nth-child(3) .num{color:var(--gulf)}
+      .session h3{font-size:1.65rem;margin:8px 0 4px}
+      .session .q{font-family:"Spectral",serif;font-style:italic;font-size:1.08rem;color:var(--ink-soft)}
+      .session p{margin-top:12px;font-size:.97rem;color:var(--ink-soft)}
+      .session .takeaway{margin-top:18px;background:var(--sky-soft);border-radius:10px;padding:10px 14px;font-size:.9rem}
+      .session .takeaway b{color:var(--ink)}
+      .session .vision{
+        margin-top:14px;background:var(--pink-soft);border:1px dashed var(--terra);
+        border-radius:12px;padding:12px 14px;font-size:.92rem;color:var(--ink);
+      }
+      .session .vision b{display:block;font-family:"Spectral",serif;font-size:1.05rem;color:var(--terra);margin-bottom:2px}
+      .session .promise{
+        margin-top:14px;background:var(--yellow-soft);border-radius:12px;padding:12px 14px;font-size:.92rem;color:var(--ink);
+      }
+      .session .promise b{
+        display:block;font-family:var(--hand);font-size:1.5rem;font-weight:700;
+        color:var(--burgundy);line-height:1.1;margin-bottom:2px;
+      }
+
+      .includes{
+        margin-top:40px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);
+        padding:30px 32px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between;
+      }
+      .includes h3{color:var(--gulf);font-size:1.3rem}
+      .includes ul{margin:8px 0 0;padding-left:20px;color:var(--ink-soft)}
+      .includes .badge{
+        background:var(--yellow);color:#2a2100;font-weight:700;border-radius:999px;
+        padding:10px 18px;font-size:.92rem;white-space:nowrap;
+      }
+
+      /* ---------- productos ---------- */
+      .products{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+      .product{
+        background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+        padding:34px 28px;display:flex;flex-direction:column;gap:12px;
+      }
+      .product.featured{border:1.5px solid var(--terra)}
+      .product .tag{
+        align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+        background:var(--chip);color:var(--burgundy);padding:5px 12px;border-radius:999px;
+      }
+      .product.featured .tag{background:var(--terra);color:#fff}
+      .product h3{font-size:1.5rem}
+      .product p{color:var(--ink-soft);font-size:.97rem}
+      .product ul{margin:2px 0 0;padding-left:20px;color:var(--ink-soft);font-size:.95rem}
+      .product li{margin:4px 0}
+      .price-note{
+        margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);
+        font-size:.92rem;color:var(--ink-soft);
+      }
+      .price-note b{color:var(--terra);font-size:1.02rem}
+      .product .btn{margin-top:6px}
+
+      /* ---------- planilla ---------- */
+      .plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px;align-items:start}
+      .plan-form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+      .plan-form h3{font-size:1.35rem;margin-bottom:6px}
+      .plan-form .hint{color:var(--ink-soft);font-size:.92rem;margin-bottom:18px}
+      label{display:block;font-weight:600;font-size:.92rem;margin:16px 0 6px}
+      label:first-of-type{margin-top:0}
+      input[type="text"],textarea,select{
+        width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);
+        color:var(--ink);padding:11px 14px;
+      }
+      textarea{resize:vertical;min-height:64px}
+      input:focus,textarea:focus,select:focus{outline:2px solid var(--pine);outline-offset:1px;border-color:var(--pine)}
+      /* La planilla se escribe como a mano, igual que en la foto de referencia */
+      #planForm input[type="text"], #planForm textarea{
+        font-family:var(--hand);font-size:1.45rem;line-height:1.25;font-weight:500;
+        background:var(--paper);
+        background-image:repeating-linear-gradient(transparent, transparent 31px, var(--paper-line) 32px);
+        padding:8px 14px 10px;
+      }
+      #planForm textarea{min-height:84px}
+      #planForm input[type="text"]::placeholder, #planForm textarea::placeholder{
+        font-family:var(--hand);color:var(--ink-soft);opacity:.75;
+      }
+      .plan-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+      .sheet{
+        background:var(--paper);border:1px solid var(--line);border-radius:6px 18px 18px 6px;
+        padding:34px 30px 34px 38px;box-shadow:var(--shadow);position:sticky;top:86px;
+        background-image:repeating-linear-gradient(transparent, transparent 31px, var(--paper-line) 32px);
+        background-position:0 18px;
+        border-left:3px solid var(--yellow);
+      }
+      .sheet h3{font-family:var(--hand);font-size:2.4rem;font-weight:700;line-height:1;text-align:center;letter-spacing:.01em}
+      .sheet .sheet-sub{text-align:center;color:var(--ink-soft);font-size:.9rem;margin-top:6px}
+      .sheet .field{margin-top:18px}
+      .sheet .field h4{
+        font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;color:var(--terra);
+        margin:0 0 4px;font-family:"Public Sans",sans-serif;
+      }
+      .sheet .field .val{
+        font-family:var(--hand);font-size:1.55rem;font-weight:500;line-height:1.3;min-height:1.55em;
+        border-bottom:1.5px dotted var(--line);padding-bottom:4px;white-space:pre-wrap;word-break:break-word;
+      }
+      .sheet .field .val.empty{color:var(--ink-soft);font-size:1.3rem;opacity:.8}
+      .sheet .areas{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:6px}
+      .sheet .areas .val{font-size:1.4rem}
+      .sheet .areas .val.empty{font-size:1.2rem}
+      .sheet .sign{margin-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.88rem;color:var(--ink-soft)}
+      .sheet .sign [data-out]{font-family:var(--hand);font-size:1.4rem;font-weight:600;color:var(--ink);margin-left:4px}
+      .copied{font-size:.88rem;color:var(--pine);font-weight:700;min-height:1.4em}
+
+      /* ---------- regalo ---------- */
+      .gift-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px;align-items:start}
+      .giftcard{
+        border-radius:20px;padding:34px;color:var(--ink);position:relative;overflow:hidden;
+        background:var(--surface);border:1.5px solid var(--burgundy);
+        box-shadow:none;min-height:250px;display:flex;flex-direction:column;gap:10px;
+      }
+      .giftcard .gc-brand{font-family:"Spectral",serif;font-size:1.05rem;letter-spacing:.04em;color:var(--gulf)}
+      .giftcard .gc-title{font-family:"Spectral",serif;font-size:1.7rem;font-style:italic;color:var(--terra)}
+      .giftcard .gc-row{font-size:.95rem;color:var(--ink-soft)}
+      .giftcard .gc-row b{color:var(--gulf)}
+      .giftcard .gc-msg{font-family:"Spectral",serif;font-style:italic;font-size:1.05rem;color:var(--burgundy);white-space:pre-wrap}
+      .giftcard .gc-foot{margin-top:auto;font-size:.82rem;color:var(--burgundy);letter-spacing:.08em;text-transform:uppercase}
+      .giftcard .gc-valid{
+        align-self:flex-start;background:var(--yellow);color:#2a2100;font-weight:700;
+        font-size:.88rem;border-radius:999px;padding:7px 14px;margin-top:4px;
+      }
+      .gift-note{
+        margin-top:14px;background:var(--yellow-soft);color:var(--ink);border-radius:12px;
+        padding:12px 16px;font-size:.94rem;
+      }
+      .gift-note b{color:var(--burgundy)}
+
+      /* ---------- sobre mariana ---------- */
+      .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+      .about-grid img{border-radius:20px;box-shadow:none;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+      .about-grid img.about-photo{aspect-ratio:3/3.35;object-position:center 22%}
+      .creds{display:grid;gap:0;margin-top:26px}
+      .cred{display:flex;gap:14px;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:18px 2px}
+      .cred .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--terra);margin-top:8px}
+      .cred:nth-child(2) .dot{background:var(--gold)}
+      .cred:nth-child(3) .dot{background:var(--gulf)}
+      .cred b{display:block;font-family:"Spectral",serif;font-size:1.08rem}
+      .cred span{color:var(--ink-soft);font-size:.94rem}
+
+      /* ---------- blog ---------- */
+      .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+      .post{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+      .post img{aspect-ratio:16/9;object-fit:cover;width:100%}
+      .post .body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+      .post .date{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--burgundy)}
+      .post h3{font-size:1.28rem}
+      .post p{color:var(--ink-soft);font-size:.95rem}
+      .post details{margin-top:auto}
+      .post summary{
+        cursor:pointer;color:var(--pine);font-weight:700;font-size:.92rem;list-style:none;
+        display:inline-flex;align-items:center;padding:8px 0;min-height:2.4rem;
+      }
+      .post summary::-webkit-details-marker{display:none}
+      .post details p{margin-top:6px}
+
+      /* ---------- reserva ---------- */
+      .book-box{
+        background:color-mix(in srgb, var(--surface) 91%, transparent);
+        border:1px solid var(--line);border-radius:24px;
+        padding:38px;box-shadow:none;margin-top:44px;position:relative;
+      }
+      .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+      .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+      .chip{
+        border:1.5px solid var(--line);background:var(--bg);color:var(--ink);
+        border-radius:999px;padding:9px 16px;cursor:pointer;font-weight:600;font-size:.9rem;min-height:2.6rem;
+      }
+      .chip[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+      .summary-out{
+        margin-top:22px;background:var(--surface-2);border-radius:14px;padding:18px 20px;
+        font-size:.95rem;white-space:pre-wrap;display:none;
+      }
+      .summary-out.show{display:block}
+      /* Las caritas de Mariana cierran la sección de reserva: al final del
+         formulario, cada quien puede reconocerse en alguna. */
+      .faces-end{
+        margin-top:36px;height:300px;border-radius:20px;border:1px solid var(--line);
+        background-image:url("assets/cuaderno-caras.jpg");
+        background-size:cover;background-position:center 26%;
+        filter:saturate(1.18) contrast(1.07);
+      }
+      @media (max-width:900px){ .faces-end{height:210px} }
+
+      footer{background:var(--gulf);color:#ffffff;padding:52px 0 56px;margin-top:20px}
+      @media (prefers-color-scheme: dark){ footer{background:var(--gulf-deep)} }
+      footer .cols{display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
+      footer p{color:#d8ecea;font-size:.92rem;max-width:36rem}
+      footer .serif{color:#ffffff}
+      footer strong{color:#ffffff}
+      .crisis{margin-top:26px;background:#ffffff;color:#3a1c1e;border-radius:12px;padding:16px 20px;font-size:.92rem}
+      .crisis strong{color:#9c0b23}
+
+      /* ================= MÓVIL — diseño pensado para teléfono =================
+         La mayoría de las visitas llegan desde el celular: en pantallas
+         angostas todo se apila en una sola columna, los botones ocupan el
+         ancho completo (fáciles de tocar), la navegación se compacta en
+         dos filas y queda una barra fija de reserva al final. */
+      @media (max-width:900px){
+        .wrap{padding:0 18px}
+        section[id],header[id]{scroll-margin-top:158px}
+
+        /* --- navegación compacta: marca centrada + enlaces en pastillas --- */
+        nav{box-shadow:0 6px 20px rgba(42,75,79,.07)}
+        .nav-in{flex-direction:column;align-items:stretch;gap:2px;padding:10px 14px 10px;text-align:center}
+        .brand{font-size:1.08rem}
+        .brand small{font-size:.62rem;margin-top:1px}
+        .nav-links{margin-left:0;justify-content:center;gap:2px 4px;margin-top:6px}
+        .nav-links a{font-size:.86rem;padding:8px 9px;border-radius:999px}
+        .nav-links a:not(.btn){background:var(--chip)}
+        .nav-links .btn{padding:10px 18px;font-size:.9rem;margin-left:2px}
+
+        /* --- hero apilado --- */
+        .hero{padding:30px 0 44px}
+        .hero-grid,.plan-grid,.gift-grid,.about-grid{grid-template-columns:1fr;gap:28px}
+        .place-tag{font-size:.68rem;letter-spacing:.05em;padding:7px 12px;margin-bottom:18px;line-height:1.45;text-align:center;display:flex;justify-content:center}
+        .hero h1{font-size:2.15rem;line-height:1.12}
+        .hero .lede{font-size:1.04rem;margin-top:14px;line-height:1.65}
+        .hero-cta{flex-direction:column;gap:10px;margin-top:24px}
+        .hero-cta .btn{width:100%;padding:15px 20px;font-size:1rem;border-radius:14px}
+        .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+        .hero-facts div{border-left:0;border-top:3px solid var(--yellow);padding:9px 2px 0 0}
+        .hero-facts b{font-size:1.08rem;line-height:1.2}
+        .hero-facts span{font-size:.76rem;line-height:1.4;display:block;margin-top:2px}
+        .hero-photo{margin-top:2px}
+        .hero-photo img{aspect-ratio:4/3;border-radius:16px}
+        .hero-card{position:relative;left:auto;bottom:auto;max-width:none;margin:-20px 12px 0;padding:14px 16px;border-radius:12px}
+
+        /* --- secciones --- */
+        section{padding:50px 0}
+        section[style]{padding-top:4px !important}
+        .sec-head h2{font-size:1.72rem;line-height:1.2}
+        .sec-head p{font-size:1rem}
+        .kicker{font-size:.7rem;margin-bottom:10px}
+
+        /* --- manifiesto --- */
+        .manifesto{padding:52px 0 46px}
+        .manifesto blockquote{font-size:1.62rem;line-height:1.32}
+        .manifesto .m-sub{font-size:1rem;margin-top:20px}
+        .manifesto .m-pillars{gap:0;margin-top:34px;padding-top:8px}
+        .manifesto .m-pillars>div{padding:16px 0;border-bottom:1px solid var(--line)}
+        .manifesto .m-pillars>div:last-child{border-bottom:0}
+        .manifesto .m-hand{font-size:2rem;margin-top:32px}
+        .manifesto .m-hand-sub{font-size:1.45rem;margin-top:28px}
+        .book-note{font-size:1.5rem}
+
+        /* --- tarjetas en una columna, aireadas --- */
+        .sessions,.products,.posts{grid-template-columns:1fr;gap:16px;margin-top:30px}
+        .session,.product{padding:24px 20px;border-radius:16px}
+        .session h3{font-size:1.45rem}
+        .product h3{font-size:1.38rem}
+        .product .btn,.session .btn{width:100%;padding:14px}
+        .includes{padding:22px 20px;margin-top:24px;flex-direction:column;align-items:stretch;gap:14px}
+        .includes .badge{white-space:normal;text-align:center;line-height:1.4}
+        .post .body{padding:18px}
+        .post img{aspect-ratio:16/8.5}
+
+        /* --- formularios cómodos al tacto --- */
+        .plan-form{padding:24px 18px;border-radius:16px}
+        .plan-form h3{font-size:1.25rem}
+        input[type="text"],textarea,select{font-size:1rem;padding:13px 14px;border-radius:12px}
+        #planForm input[type="text"],#planForm textarea{font-size:1.35rem}
+        .plan-actions{flex-direction:column;gap:10px}
+        .plan-actions .btn{width:100%;padding:14px}
+        .sheet{position:static;padding:26px 18px 26px 20px;border-radius:6px 14px 14px 6px}
+        .sheet h3{font-size:2rem}
+        .sheet .field .val{font-size:1.4rem}
+        .sheet .sign{flex-direction:column;gap:6px}
+        .giftcard{padding:26px 20px;min-height:0;border-radius:16px}
+        .giftcard .gc-title{font-size:1.5rem}
+        .gift-grid,.plan-grid{gap:22px;margin-top:30px}
+
+        /* --- sobre Mariana / blog --- */
+        .about-grid{gap:22px}
+        .about-grid img{aspect-ratio:4/3;border-radius:16px}
+        .about-grid img.about-photo{aspect-ratio:3/3.1;border-radius:16px}
+        .about-grid h2{font-size:1.72rem !important;line-height:1.2}
+        .cred{padding:15px 0}
+
+        /* --- reserva --- */
+        .book-grid{grid-template-columns:1fr}
+        .book-box{padding:24px 18px;border-radius:18px;margin-top:28px}
+        .chips{gap:8px}
+        #dayChips{display:grid;grid-template-columns:repeat(3,1fr)}
+        #timeChips{display:grid;grid-template-columns:repeat(3,1fr)}
+        .chip{padding:11px 6px;font-size:.88rem;text-align:center}
+        .faces-end{height:190px;border-radius:16px;margin-top:26px}
+
+        /* --- arte de fondo: solo un asomo en los bordes, sin tapar el texto --- */
+        .art-bg--personajes{width:82vw;height:46%;opacity:.28}
+        .art-bg--rojo{width:80vw;height:42%;opacity:.24}
+
+        /* --- pie --- */
+        footer{padding:42px 0 110px}
+        footer .cols{flex-direction:column;gap:18px}
+        .crisis{padding:14px 16px}
+
+        /* --- barra fija de reserva (solo teléfono) --- */
+        .mobile-cta{
+          display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;
+          padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+          background:color-mix(in srgb, var(--bg) 92%, transparent);
+          backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+          border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(42,75,79,.10);
+        }
+        .mobile-cta .btn{flex:1;padding:14px 10px;font-size:.95rem;border-radius:12px}
+        .mobile-cta .btn.ghost{flex:0 1 auto}
+      }
+      @media (max-width:420px){
+        .hero h1{font-size:1.95rem}
+        .hero-facts b{font-size:1rem}
+        .sheet .areas{grid-template-columns:1fr;gap:4px}
+        .nav-links a{font-size:.82rem;padding:8px 7px}
+        .manifesto blockquote{font-size:1.5rem}
+      }
+      @media (prefers-reduced-motion: reduce){
+        html{scroll-behavior:auto}
+        .btn{transition:none}
+      }
+      @media print{
+        nav,.hero,.no-print,footer .cols{display:none !important}
+        body{background:#fff}
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="nav-in">
+        <a class="brand" href="#inicio">Mariana Aviles Aguirre<small>Psicóloga · Ciudad de México</small></a>
+        <div class="nav-links">
+          <a href="#manifiesto">Manifiesto</a>
+          <a href="#intensivo">El intensivo</a>
+          <a href="#formatos">Formatos</a>
+          <a href="#plan">Tu plan 2027</a>
+          <a href="#sobre">Sobre Mariana</a>
+          <a href="#blog">Blog</a>
+          <a class="btn" href="#reservar">Reservar</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="place-tag">Intensivo de cierre de año · En línea y CDMX</span>
+          <h1>Suelta lo que ya no va contigo. <em>Empieza el año nuevo con un plan.</em></h1>
+          <p class="lede">Tres sesiones de terapia intensiva con la psicóloga <strong>Mariana Aviles Aguirre</strong> para cerrar tu año con intención: qué dejas ir, qué sigues trabajando y qué quieres construir. Sola, a tu ritmo — o con tu grupo de amigas.</p>
+          <div class="hero-cta">
+            <a class="btn terra" href="#reservar">Quiero mi lugar</a>
+            <a class="btn ghost" href="#formatos">Ver formatos y regalos</a>
+          </div>
+          <div class="hero-facts">
+            <div><b>3 sesiones</b><span>guiadas, una por tema</span></div>
+            <div><b>1 plan</b><span>interactivo, tuyo para 2027</span></div>
+            <div><b>2 formatos</b><span>individual o entre amigas</span></div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/amigas.jpg" alt="Grupo de amigas riendo juntas en un ambiente cálido" />
+          <div class="hero-card">
+            <b>Paquete de amigas</b>
+            <span>Júntense y el precio por persona baja. Cerrar el año acompañada se siente distinto.</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MANIFIESTO ================= -->
+    <section class="manifesto" id="manifiesto">
+      <div class="wrap">
+        <div class="manifesto-in">
+          <p class="kicker">Manifiesto · Así es trabajar conmigo</p>
+          <blockquote>Ser una <em>mala feminista</em>, donde siempre nos cuestionamos.</blockquote>
+          <p class="m-sub">Dirigido por una especialista que puede <strong>potenciar tu potencial</strong>. Siente que estás hablando con una amiga — <strong>pero soy una experta</strong>. No te voy a hacer sentir incómoda: te voy a escuchar y vamos a trabajar juntas.</p>
+          <div class="m-pillars">
+            <div><b><i></i>Nos cuestionamos</b><span>Sin respuestas perfectas ni poses: preguntas honestas, siempre.</span></div>
+            <div><b><i></i>Amiga, pero experta</b><span>La cercanía de una amiga, con la formación de una especialista.</span></div>
+            <div><b><i></i>Juntas, sin incomodidad</b><span>Te escucho sin juzgarte — y trabajamos juntas, a tu ritmo.</span></div>
+          </div>
+          <p class="m-hand-sub">Puedes decidir disfrutar desde el principio</p>
+          <p class="m-hand">More amor por favor</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTENSIVO ================= -->
+    <section id="intensivo">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">El intensivo</p>
+          <h2>Tres sesiones, tres preguntas honestas</h2>
+          <p>No es un curso para “pensar positivo”. Es un proceso terapéutico corto y profundo, con dirección clara: cada sesión responde una pregunta y te deja una parte de tu plan escrita por ti.</p>
+        </div>
+        <div class="sessions">
+          <article class="session">
+            <p class="num">Sesión 1</p>
+            <h3>Soltar</h3>
+            <p class="q">¿Qué quiero dejar ir?</p>
+            <p>Duelos, hábitos, culpas, relaciones y versiones de ti que ya cumplieron su ciclo. Nombrarlo es el primer paso para no cargarlo otro año más.</p>
+            <div class="takeaway"><b>Te llevas:</b> tu lista de cierre — lo que sueltas y por qué.</div>
+          </article>
+          <article class="session">
+            <p class="num">Sesión 2</p>
+            <h3>Sostener</h3>
+            <p class="q">¿Qué quiero seguir trabajando?</p>
+            <p>Lo que ya empezaste a sanar merece constancia, no abandono en enero. Revisamos tus avances reales y qué necesitan para seguir creciendo.</p>
+            <div class="takeaway"><b>Te llevas:</b> tus procesos en curso, con el siguiente paso claro.</div>
+          </article>
+          <article class="session">
+            <p class="num">Sesión 3</p>
+            <h3>Sembrar</h3>
+            <p class="q">¿Qué quiero para el siguiente año?</p>
+            <p>Intenciones con forma: metas por área de tu vida, con pasos pequeños y fechas. Aquí tu plan 2027 queda completo y listo para usarse.</p>
+            <div class="vision"><b>El cierre con broche de oro</b>La última media hora de la sesión es para armar tu <strong>vision board mental</strong>: ves tu 2027, lo sientes tuyo y sales con esa imagen clara como brújula para todo el año.</div>
+            <div class="promise"><b>Y al final, tu promesa</b>Antes de irte, te haces una promesa a ti misma: una sola, clara, imposible de olvidar. La escribes en tu planilla, la firmas — y te la llevas puesta todo el año.</div>
+            <div class="takeaway"><b>Te llevas:</b> tu plan interactivo 2027 terminado, tu vision board mental bien grabado — y tu promesa, firmada por ti.</div>
+          </article>
+        </div>
+        <div class="includes">
+          <div>
+            <h3>Todo el intensivo incluye</h3>
+            <ul>
+              <li>3 sesiones guiadas por Mariana, en vivo</li>
+              <li>La planilla interactiva para construir tu plan sesión a sesión</li>
+              <li>Un plan 2027 claro, personal y accionable al terminar</li>
+              <li><strong>La última media hora de Sembrar, solo para ti:</strong> armas tu vision board mental y te llevas tu 2027 en imágenes</li>
+              <li><strong>Tu promesa:</strong> el intensivo cierra con una promesa que te haces a ti misma — y que te acompaña todo el año</li>
+            </ul>
+          </div>
+          <span class="badge">Cupo limitado por temporada</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMATOS / PRODUCTOS ================= -->
+    <section id="formatos" style="padding-top:10px">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Formatos</p>
+          <h2>Elige cómo quieres vivirlo</h2>
+          <p>El mismo intensivo de 3 sesiones, en el formato que te acomode — y una forma de regalarlo a alguien que quieres.</p>
+        </div>
+        <div class="products">
+          <article class="product">
+            <span class="tag">Producto 1 · Privado</span>
+            <h3>Intensivo individual</h3>
+            <p>Las 3 sesiones en privado con Mariana, a tu ritmo y con total confidencialidad. Ideal si tu cierre de año es muy personal.</p>
+            <ul>
+              <li>3 sesiones individuales en vivo</li>
+              <li>Planilla interactiva personal</li>
+              <li>Cierre con tu vision board mental</li>
+              <li>Horarios a convenir</li>
+            </ul>
+            <div class="price-note"><b>Precio por confirmar</b> al momento de reservar.</div>
+            <a class="btn" href="#reservar" data-formato="Intensivo individual">Reservar individual</a>
+          </article>
+          <article class="product featured">
+            <span class="tag">Producto 2 · El favorito</span>
+            <h3>Paquete de amigas</h3>
+            <p>El mismo intensivo, vivido en círculo con tus amigas: se acompañan, se escuchan y cada una sale con su propio plan 2027.</p>
+            <ul>
+              <li>3 sesiones grupales guiadas</li>
+              <li>Planilla interactiva para cada una</li>
+              <li>Cada una arma su vision board mental en la última media hora</li>
+              <li><strong>Entre más amigas se junten, más baja el precio por persona</strong></li>
+            </ul>
+            <div class="price-note"><b>Precio por persona con descuento de grupo</b> — se cotiza según el tamaño de tu grupo.</div>
+            <a class="btn terra" href="#reservar" data-formato="Paquete de amigas">Armar mi grupo</a>
+          </article>
+          <article class="product">
+            <span class="tag">Producto 3 · Para regalar</span>
+            <h3>Tarjeta de regalo</h3>
+            <p>Regala el intensivo completo — o sesiones de terapia — a esa amiga que sabes que lo necesita. Personalízala aquí abajo y prepárala en un minuto.</p>
+            <ul>
+              <li>Válida para el intensivo o sesiones</li>
+              <li>Mensaje personalizado de tu parte</li>
+              <li>Se entrega en formato digital</li>
+              <li><strong>2 meses para decir “ahora sí”</strong> — sin prisas, pero sin dejarla olvidada en un cajón</li>
+            </ul>
+            <div class="price-note"><b>Monto a confirmar</b> al momento de la compra.</div>
+            <a class="btn" href="#regalo">Personalizar tarjeta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PLANILLA INTERACTIVA ================= -->
+    <section id="plan" style="padding-top:10px">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Tu plan interactivo</p>
+          <h2>Empieza tu planilla hoy mismo</h2>
+          <p>Esta es la planilla que se trabaja durante el intensivo. Llénala aquí como primer borrador — al terminar puedes descargarla en formato imprimible o copiarla para pegarla donde quieras. En las sesiones, Mariana te acompaña a profundizar cada respuesta.</p>
+        </div>
+        <div class="plan-grid">
+          <form class="plan-form" id="planForm" autocomplete="off">
+            <h3>Mi cierre y mi comienzo</h3>
+            <p class="hint">Escribe sin filtro, como en tu cuaderno — la planilla usa letra manuscrita, igual que si la llenaras a mano. Nadie ve esto más que tú: nada se guarda ni se envía.</p>
+            <label for="f-nombre">Mi nombre</label>
+            <input type="text" id="f-nombre" placeholder="¿Cómo te llamas?" />
+            <label for="f-soltar">Sesión 1 · Soltar — ¿qué quiero dejar ir?</label>
+            <textarea id="f-soltar" placeholder="Un hábito, una culpa, una relación, una exigencia…"></textarea>
+            <label for="f-sostener">Sesión 2 · Sostener — ¿qué quiero seguir trabajando?</label>
+            <textarea id="f-sostener" placeholder="Lo que ya empecé a sanar y no quiero abandonar…"></textarea>
+            <label for="f-sembrar">Sesión 3 · Sembrar — ¿qué quiero para el siguiente año?</label>
+            <textarea id="f-sembrar" placeholder="Mi intención principal para 2027 es…"></textarea>
+            <label for="f-mente">Un paso pequeño · Mente y emociones</label>
+            <input type="text" id="f-mente" placeholder="Ej.: retomar terapia una vez al mes" />
+            <label for="f-cuerpo">Un paso pequeño · Cuerpo y salud</label>
+            <input type="text" id="f-cuerpo" placeholder="Ej.: caminar 20 minutos al día" />
+            <label for="f-relaciones">Un paso pequeño · Relaciones</label>
+            <input type="text" id="f-relaciones" placeholder="Ej.: una comida al mes con mis amigas" />
+            <label for="f-proyectos">Un paso pequeño · Trabajo y proyectos</label>
+            <input type="text" id="f-proyectos" placeholder="Ej.: lanzar mi proyecto en marzo" />
+            <label for="f-escuchar1">Tres cosas que me gustaría escuchar de alguien más — para decírmelas a mí misma</label>
+            <p class="hint" style="margin:-2px 0 10px">Piensa en esas palabras que siempre esperas oír de fuera. Escríbelas aquí, en primera persona, como si hoy te las dijeras tú.</p>
+            <input type="text" id="f-escuchar1" placeholder="1. Ej.: Estoy orgullosa de ti…" style="margin-bottom:8px" />
+            <input type="text" id="f-escuchar2" placeholder="2. Ej.: No tienes que poder con todo…" style="margin-bottom:8px" />
+            <input type="text" id="f-escuchar3" placeholder="3. Ej.: Mereces descansar sin sentir culpa…" />
+            <label for="f-promesa">Mi promesa — lo que me prometo para el siguiente año</label>
+            <textarea id="f-promesa" placeholder="Me prometo que este año yo…"></textarea>
+            <label for="f-fecha">Me comprometo a revisar este plan el día</label>
+            <input type="text" id="f-fecha" placeholder="Ej.: 1 de marzo de 2027" />
+            <div class="plan-actions no-print">
+              <button type="button" class="btn terra" id="btnDownload">Descargar planilla imprimible</button>
+              <button type="button" class="btn ghost" id="btnCopyPlan">Copiar mi plan</button>
+            </div>
+            <p class="copied" id="planMsg" role="status"></p>
+          </form>
+          <div class="sheet" id="sheet" aria-live="polite">
+            <h3>Mi plan 2027</h3>
+            <p class="sheet-sub">Intensivo de cierre de año · con Mariana Aviles Aguirre, psicóloga</p>
+            <div class="field"><h4>Dejo ir</h4><div class="val empty" data-out="soltar">Lo que sueltas aparecerá aquí…</div></div>
+            <div class="field"><h4>Sigo trabajando</h4><div class="val empty" data-out="sostener">Tus procesos en curso aparecerán aquí…</div></div>
+            <div class="field"><h4>Quiero para el siguiente año</h4><div class="val empty" data-out="sembrar">Tu intención aparecerá aquí…</div></div>
+            <div class="field"><h4>Mis primeros pasos</h4>
+              <div class="areas">
+                <div><h4>Mente</h4><div class="val empty" data-out="mente">—</div></div>
+                <div><h4>Cuerpo</h4><div class="val empty" data-out="cuerpo">—</div></div>
+                <div><h4>Relaciones</h4><div class="val empty" data-out="relaciones">—</div></div>
+                <div><h4>Proyectos</h4><div class="val empty" data-out="proyectos">—</div></div>
+              </div>
+            </div>
+            <div class="field"><h4>Tres cosas que quisiera escuchar — y hoy me las digo yo</h4>
+              <div class="val empty" data-out="escuchar1" style="margin-top:6px">1. Lo primero que necesitas oírte decir…</div>
+              <div class="val empty" data-out="escuchar2" style="margin-top:4px">2. Lo segundo que necesitas oírte decir…</div>
+              <div class="val empty" data-out="escuchar3" style="margin-top:4px">3. Lo tercero que necesitas oírte decir…</div>
+            </div>
+            <div class="field"><h4>Mi promesa</h4><div class="val empty" data-out="promesa">Tu promesa aparecerá aquí…</div></div>
+            <div class="sign">
+              <span>Nombre: <span data-out="nombre">___________</span></span>
+              <span>Reviso mi plan el: <span data-out="fecha">___________</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TARJETA DE REGALO ================= -->
+    <section id="regalo" style="padding-top:10px">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Tarjeta de regalo</p>
+          <h2>Regala un comienzo</h2>
+          <p>A veces el mejor regalo no es una cosa: es un espacio para sanar. Personaliza la tarjeta y copia el mensaje para enviarla junto con tu regalo. Y que nadie se estrese: quien la reciba tiene <strong>2 meses completos para canjearla</strong> — tiempo de sobra para animarse, cero pretextos para postergarse.</p>
+        </div>
+        <div class="gift-grid">
+          <form class="plan-form" id="giftForm" autocomplete="off">
+            <h3>Personaliza tu tarjeta</h3>
+            <p class="hint">La vista previa se actualiza mientras escribes.</p>
+            <label for="g-para">Para</label>
+            <input type="text" id="g-para" placeholder="Nombre de tu amiga" />
+            <label for="g-de">De</label>
+            <input type="text" id="g-de" placeholder="Tu nombre" />
+            <label for="g-uso">La tarjeta es para</label>
+            <select id="g-uso">
+              <option>El intensivo completo de 3 sesiones</option>
+              <option>El intensivo en paquete de amigas</option>
+              <option>Sesiones de terapia individual</option>
+            </select>
+            <label for="g-msg">Tu mensaje</label>
+            <textarea id="g-msg" placeholder="Te regalo un espacio para ti. Te quiero."></textarea>
+            <div class="plan-actions">
+              <button type="button" class="btn terra" id="btnCopyGift">Copiar texto de la tarjeta</button>
+            </div>
+            <p class="copied" id="giftMsg" role="status"></p>
+            <p class="gift-note"><b>Sin fecha de caducidad exprés:</b> la tarjeta se puede canjear durante <b>2 meses</b> a partir de su compra. Regálala hoy — que la use cuando esté lista.</p>
+          </form>
+          <div class="giftcard" aria-live="polite">
+            <p class="gc-brand">Mariana Aviles Aguirre · Psicóloga</p>
+            <p class="gc-title">Tarjeta de regalo</p>
+            <p class="gc-row">Para: <b id="gcPara">tu amiga</b></p>
+            <p class="gc-row">De: <b id="gcDe">ti</b></p>
+            <p class="gc-row">Válida para: <b id="gcUso">El intensivo completo de 3 sesiones</b></p>
+            <p class="gc-msg" id="gcMsg"></p>
+            <p class="gc-valid">Tienes 2 meses para canjearla — sin prisas, sin olvidos</p>
+            <p class="gc-foot">Cierre de año · Soltar · Sostener · Sembrar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE MARIANA ================= -->
+    <section id="sobre" style="padding-top:10px">
+      <div class="wrap about-grid">
+        <img class="about-photo" src="assets/mariana.jpg" alt="Mariana Aviles Aguirre, psicóloga, sonriendo con una blusa amarilla frente a una pared roja" />
+        <div>
+          <p class="kicker">Sobre Mariana</p>
+          <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:600">Psicóloga, docente y acompañante de procesos</h2>
+          <p style="margin-top:14px;color:var(--ink-soft)">Mariana Aviles Aguirre es licenciada en Psicología por la UNAM, titulada con cédula profesional, y actualmente cursa la Maestría en Terapia Cognitivo Conductual. Acompaña procesos terapéuticos desde la Ciudad de México, con una mirada cálida y sin juicios. Su trabajo une la práctica clínica con la educación: conoce de cerca cómo aprendemos, cómo nos relacionamos y cómo cada mente —incluidas las neurodivergentes— merece un espacio a su medida.</p>
+          <div class="creds">
+            <div class="cred"><span class="dot"></span><div><b>Formación con respaldo</b><span>Licenciatura en Psicología por la UNAM (titulada, con cédula profesional) y Maestría en Terapia Cognitivo Conductual en curso. Diplomados en Psicoterapia Breve, Intervención Psicopedagógica y Neurodivergencias (Universidad ISEP).</span></div></div>
+            <div class="cred"><span class="dot"></span><div><b>Experiencia clínica desde 2019</b><span>Clínica Universitaria de Salud Integral de la FES Iztacala (UNAM), atención primaria en adicciones (UNEME CAPA) y terapia con adultos en asociaciones civiles. Consultorio privado desde 2021.</span></div></div>
+            <div class="cred"><span class="dot"></span><div><b>Docente universitaria</b><span>Imparte asignaturas de la carrera de Psicología en la Universidad Humanitas, formando a las nuevas generaciones de psicólogas y psicólogos.</span></div></div>
+            <div class="cred"><span class="dot"></span><div><b>Psicóloga y terapeuta</b><span>Sesiones de terapia e intensivos terapéuticos, en línea y en la Ciudad de México.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section id="blog" style="padding-top:10px">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Blog</p>
+          <h2>Reflexiones para cerrar y comenzar</h2>
+          <p>Notas breves de Mariana sobre el arte de soltar, sostener y sembrar — el mismo camino que recorre el intensivo.</p>
+        </div>
+        <div class="posts">
+          <article class="post">
+            <img src="assets/diario.jpg" alt="Mujer escribiendo en su diario junto a una taza de té" />
+            <div class="body">
+              <p class="date">Reflexión · Soltar</p>
+              <h3>Soltar no es olvidar: es dejar de cargar</h3>
+              <p>Hay cosas que no se sueltan porque ya no duelen, sino porque decidimos que ya no nos toca cargarlas.</p>
+              <details>
+                <summary>Leer más</summary>
+                <p>Soltar no borra lo vivido ni lo vuelve menos importante. Lo que cambia es el lugar que ocupa en tu vida: pasa de ser un peso diario a ser una parte de tu historia. En la primera sesión del intensivo hacemos ese inventario con honestidad —qué pesa, desde cuándo, y qué pasaría si lo dejaras en este año que termina— para que el nuevo año empiece más ligero.</p>
+              </details>
+            </div>
+          </article>
+          <article class="post">
+            <img src="assets/sesion.webp" alt="Conversación de terapia entre dos mujeres" />
+            <div class="body">
+              <p class="date">Reflexión · Sostener</p>
+              <h3>Lo que ya empezaste también cuenta</h3>
+              <p>Enero nos tienta a empezar de cero. Pero sanar no es una línea recta, y tus avances merecen continuidad.</p>
+              <details>
+                <summary>Leer más</summary>
+                <p>Cada diciembre escucho lo mismo: “este año no logré nada”. Y casi siempre es falso. Hubo conversaciones difíciles que sí tuviste, límites que sí pusiste, días malos que sí atravesaste. La segunda sesión del intensivo es para reconocer ese trabajo en curso y darle el siguiente paso, en lugar de castigarlo con una lista de propósitos desde cero.</p>
+              </details>
+            </div>
+          </article>
+          <article class="post">
+            <img src="assets/amigas.jpg" alt="Amigas riendo juntas" />
+            <div class="body">
+              <p class="date">Reflexión · Sembrar</p>
+              <h3>Un plan entre amigas se sostiene mejor</h3>
+              <p>Las intenciones que se dicen en voz alta, frente a quien te quiere, tienen otra fuerza.</p>
+              <details>
+                <summary>Leer más</summary>
+                <p>Por eso el intensivo también se vive en grupo: cuando tus amigas conocen tu plan, se vuelven testigos amables de él. No para vigilarte, sino para recordarte en febrero lo que prometiste en diciembre. La tercera sesión convierte los deseos en pasos pequeños con fecha — y el grupo los celebra contigo.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESERVA ================= -->
+    <section id="reservar" class="has-art" style="padding-top:10px">
+      <div class="art-bg art-bg--rojo" aria-hidden="true"></div>
+      <div class="art-bg art-bg--personajes" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Reserva</p>
+          <h2>Prepara tu solicitud de reserva</h2>
+          <p>Cuéntanos qué formato quieres y en qué horarios te queda mejor. Al terminar, la página arma tu mensaje listo para copiar y enviar a Mariana — ella confirma tu horario y el precio de tu formato.</p>
+          <p class="book-note">¿Te reconoces en alguna de estas caritas? Aquí caben todas.</p>
+        </div>
+        <div class="book-box">
+          <form id="bookForm" autocomplete="off">
+            <div class="book-grid">
+              <div>
+                <label for="b-nombre">Tu nombre</label>
+                <input type="text" id="b-nombre" placeholder="¿Cómo te llamas?" />
+              </div>
+              <div>
+                <label for="b-formato">Formato</label>
+                <select id="b-formato">
+                  <option>Intensivo individual</option>
+                  <option>Paquete de amigas</option>
+                  <option>Tarjeta de regalo</option>
+                </select>
+              </div>
+              <div id="grupoField" style="display:none">
+                <label for="b-grupo">¿Cuántas amigas son en total? (incluyéndote)</label>
+                <select id="b-grupo">
+                  <option>2 amigas</option>
+                  <option>3 amigas</option>
+                  <option>4 amigas</option>
+                  <option>5 amigas</option>
+                  <option>6 o más amigas</option>
+                </select>
+              </div>
+              <div>
+                <label for="b-modalidad">Modalidad</label>
+                <select id="b-modalidad">
+                  <option>En línea</option>
+                  <option>Presencial en Ciudad de México</option>
+                  <option>La que esté disponible</option>
+                </select>
+              </div>
+            </div>
+            <label>Días que te funcionan</label>
+            <div class="chips" id="dayChips">
+              <button type="button" class="chip" aria-pressed="false">Lunes</button>
+              <button type="button" class="chip" aria-pressed="false">Martes</button>
+              <button type="button" class="chip" aria-pressed="false">Miércoles</button>
+              <button type="button" class="chip" aria-pressed="false">Jueves</button>
+              <button type="button" class="chip" aria-pressed="false">Viernes</button>
+              <button type="button" class="chip" aria-pressed="false">Sábado</button>
+            </div>
+            <label>Horario preferido</label>
+            <div class="chips" id="timeChips">
+              <button type="button" class="chip" aria-pressed="false">Mañanas</button>
+              <button type="button" class="chip" aria-pressed="false">Tardes</button>
+              <button type="button" class="chip" aria-pressed="false">Noches</button>
+            </div>
+            <label for="b-nota">¿Algo que quieras contar antes? (opcional)</label>
+            <textarea id="b-nota" placeholder="Ej.: queremos hacerlo antes de que termine el año…"></textarea>
+            <div class="plan-actions">
+              <button type="button" class="btn terra" id="btnBook">Armar mi mensaje de reserva</button>
+              <button type="button" class="btn ghost" id="btnCopyBook" style="display:none">Copiar mensaje</button>
+            </div>
+            <div class="summary-out" id="bookOut" aria-live="polite"></div>
+            <p class="copied" id="bookMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="faces-end" role="img" aria-label="Dibujo de Mariana: una hoja de su cuaderno llena de caritas distintas, cada una con su propia expresión"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <p class="serif" style="font-size:1.25rem;color:#ffffff;font-weight:700">Mariana Aviles Aguirre</p>
+            <p>Psicóloga · Docente en educación especial · Docente universitaria<br />Ciudad de México · Sesiones en línea para donde estés</p>
+          </div>
+          <div>
+            <p><strong style="color:#ffffff">El intensivo</strong><br />Soltar · Sostener · Sembrar<br />Individual o con tu grupo de amigas</p>
+          </div>
+        </div>
+        <div class="crisis">
+          <strong>Nota importante:</strong> este espacio acompaña procesos de crecimiento y no sustituye la atención en crisis. Si tú o alguien cercano está en riesgo, en México puedes llamar a la <strong>Línea de la Vida: 800 911 2000</strong> (gratuita, 24/7) o al <strong>911</strong> en una emergencia.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Barra de acción rápida: solo se ve en teléfono -->
+    <div class="mobile-cta" aria-label="Acciones rápidas">
+      <a class="btn terra" href="#reservar">Reservar mi lugar</a>
+      <a class="btn ghost" href="#formatos">Ver formatos</a>
+    </div>
+
+    <script>
+      (function(){
+        "use strict";
+        function $(id){ return document.getElementById(id); }
+        function val(id){ var el = $(id); return el ? el.value.trim() : ""; }
+        function copyText(text, msgEl, okMsg){
+          function done(){ msgEl.textContent = okMsg; }
+          if (navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+          } else { fallback(); }
+          function fallback(){
+            var ta = document.createElement("textarea");
+            ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+            document.body.appendChild(ta); ta.select();
+            try { document.execCommand("copy"); done(); }
+            catch(e){ msgEl.textContent = "No se pudo copiar automáticamente: selecciona el texto y cópialo manualmente."; }
+            document.body.removeChild(ta);
+          }
+        }
+
+        /* ---------- Planilla interactiva ---------- */
+        var planMap = [
+          ["f-soltar","soltar","Lo que sueltas aparecerá aquí…"],
+          ["f-sostener","sostener","Tus procesos en curso aparecerán aquí…"],
+          ["f-sembrar","sembrar","Tu intención aparecerá aquí…"],
+          ["f-mente","mente","—"],
+          ["f-cuerpo","cuerpo","—"],
+          ["f-relaciones","relaciones","—"],
+          ["f-proyectos","proyectos","—"],
+          ["f-escuchar1","escuchar1","1. Lo primero que necesitas oírte decir…"],
+          ["f-escuchar2","escuchar2","2. Lo segundo que necesitas oírte decir…"],
+          ["f-escuchar3","escuchar3","3. Lo tercero que necesitas oírte decir…"],
+          ["f-promesa","promesa","Tu promesa aparecerá aquí…"]
+        ];
+        function refreshPlan(){
+          planMap.forEach(function(pair){
+            var out = document.querySelector('[data-out="'+pair[1]+'"]');
+            if(!out) return;
+            var v = val(pair[0]);
+            if(v && pair[1].indexOf("escuchar") === 0){
+              var num = pair[1].replace("escuchar","");
+              out.textContent = num + ". " + v;
+            } else {
+              out.textContent = v || pair[2];
+            }
+            out.classList.toggle("empty", !v);
+          });
+          var n = document.querySelector('[data-out="nombre"]');
+          if(n) n.textContent = val("f-nombre") || "___________";
+          var f = document.querySelector('[data-out="fecha"]');
+          if(f) f.textContent = val("f-fecha") || "___________";
+        }
+        ["f-nombre","f-soltar","f-sostener","f-sembrar","f-mente","f-cuerpo","f-relaciones","f-proyectos","f-escuchar1","f-escuchar2","f-escuchar3","f-promesa","f-fecha"]
+          .forEach(function(id){ var el = $(id); if(el) el.addEventListener("input", refreshPlan); });
+        refreshPlan();
+
+        function planText(){
+          var lines = [
+            "MI PLAN 2027 — Intensivo de cierre de año",
+            "con Mariana Aviles Aguirre, psicóloga",
+            "",
+            "Nombre: " + (val("f-nombre") || "—"),
+            "",
+            "DEJO IR: " + (val("f-soltar") || "—"),
+            "",
+            "SIGO TRABAJANDO: " + (val("f-sostener") || "—"),
+            "",
+            "QUIERO PARA EL SIGUIENTE AÑO: " + (val("f-sembrar") || "—"),
+            "",
+            "MIS PRIMEROS PASOS:",
+            "· Mente y emociones: " + (val("f-mente") || "—"),
+            "· Cuerpo y salud: " + (val("f-cuerpo") || "—"),
+            "· Relaciones: " + (val("f-relaciones") || "—"),
+            "· Trabajo y proyectos: " + (val("f-proyectos") || "—"),
+            "",
+            "TRES COSAS QUE ME GUSTARÍA ESCUCHAR DE ALGUIEN MÁS — Y HOY ME LAS DIGO YO:",
+            "1. " + (val("f-escuchar1") || "—"),
+            "2. " + (val("f-escuchar2") || "—"),
+            "3. " + (val("f-escuchar3") || "—"),
+            "",
+            "MI PROMESA: " + (val("f-promesa") || "—"),
+            "",
+            "Me comprometo a revisar este plan el: " + (val("f-fecha") || "—")
+          ];
+          return lines.join("\n");
+        }
+        $("btnCopyPlan").addEventListener("click", function(){
+          copyText(planText(), $("planMsg"), "¡Listo! Tu plan quedó copiado.");
+        });
+        $("btnDownload").addEventListener("click", function(){
+          var esc = function(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); };
+          var hand = "'Patrick Hand','Segoe Print',cursive";
+          var row = function(label, v){
+            return '<div style="margin-top:22px"><h4 style="margin:0 0 2px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ee4b2e;font-family:Arial,sans-serif">'
+              + label + '</h4><div style="font-family:' + hand + ';font-size:26px;font-weight:500;line-height:1.3;color:#3a1c1e;border-bottom:1.5px dotted #e9dcc2;padding-bottom:4px;white-space:pre-wrap">'
+              + (esc(v) || "—") + "</div></div>";
+          };
+          var html = '<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Mi plan 2027</title>'
+            + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+            + '<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">'
+            + '<style>body{-webkit-print-color-adjust:exact;print-color-adjust:exact} @media print{body{margin:0 auto}} </style></head>'
+            + '<body style="font-family:Georgia,serif;color:#3a1c1e;max-width:640px;margin:40px auto;padding:32px 28px 36px 36px;line-height:1.5;background:#ffffff;background-image:repeating-linear-gradient(transparent,transparent 31px,#b9cff0 32px);border-left:3px solid #ebc34e">'
+            + '<h1 style="font-family:' + hand + ';text-align:center;font-size:52px;font-weight:700;line-height:1;margin:0 0 2px;color:#2a4b4f">Mi plan 2027</h1>'
+            + '<p style="text-align:center;color:#735055;margin-top:4px;font-size:14px">Intensivo de cierre de año · con Mariana Aviles Aguirre, psicóloga</p>'
+            + row("Dejo ir", val("f-soltar"))
+            + row("Sigo trabajando", val("f-sostener"))
+            + row("Quiero para el siguiente año", val("f-sembrar"))
+            + '<div style="margin-top:22px"><h4 style="margin:0 0 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ee4b2e;font-family:Arial,sans-serif">Mis primeros pasos</h4>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3"><b style="font-family:Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2a4b4f">Mente:</b> ' + (esc(val("f-mente")) || "—") + '</p>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3"><b style="font-family:Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2a4b4f">Cuerpo:</b> ' + (esc(val("f-cuerpo")) || "—") + '</p>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3"><b style="font-family:Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2a4b4f">Relaciones:</b> ' + (esc(val("f-relaciones")) || "—") + '</p>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3"><b style="font-family:Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2a4b4f">Proyectos:</b> ' + (esc(val("f-proyectos")) || "—") + '</p></div>'
+            + '<div style="margin-top:22px"><h4 style="margin:0 0 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ee4b2e;font-family:Arial,sans-serif">Tres cosas que me gustaría escuchar de alguien más — y hoy me las digo yo</h4>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3;color:#3a1c1e;border-bottom:1.5px dotted #e9dcc2;padding-bottom:4px">1. ' + (esc(val("f-escuchar1")) || "—") + '</p>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3;color:#3a1c1e;border-bottom:1.5px dotted #e9dcc2;padding-bottom:4px">2. ' + (esc(val("f-escuchar2")) || "—") + '</p>'
+            + '<p style="margin:6px 0;font-family:' + hand + ';font-size:24px;line-height:1.3;color:#3a1c1e;border-bottom:1.5px dotted #e9dcc2;padding-bottom:4px">3. ' + (esc(val("f-escuchar3")) || "—") + '</p></div>'
+            + row("Mi promesa", val("f-promesa"))
+            + '<div style="margin-top:34px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#735055;font-family:Arial,sans-serif">'
+            + '<span>Nombre: <span style="font-family:' + hand + ';font-size:24px;font-weight:600;color:#3a1c1e">' + (esc(val("f-nombre")) || "___________") + '</span></span>'
+            + '<span>Reviso mi plan el: <span style="font-family:' + hand + ';font-size:24px;font-weight:600;color:#3a1c1e">' + (esc(val("f-fecha")) || "___________") + '</span></span></div>'
+            + "</body></html>";
+          var blob = new Blob([html], {type:"text/html"});
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = "mi-plan-2027.html";
+          document.body.appendChild(a); a.click();
+          setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 400);
+          $("planMsg").textContent = "Planilla descargada: ábrela en tu navegador e imprímela desde ahí.";
+        });
+
+        /* ---------- Tarjeta de regalo ---------- */
+        function refreshGift(){
+          $("gcPara").textContent = val("g-para") || "tu amiga";
+          $("gcDe").textContent = val("g-de") || "ti";
+          $("gcUso").textContent = val("g-uso");
+          $("gcMsg").textContent = val("g-msg");
+        }
+        ["g-para","g-de","g-uso","g-msg"].forEach(function(id){
+          var el = $(id); if(el){ el.addEventListener("input", refreshGift); el.addEventListener("change", refreshGift); }
+        });
+        refreshGift();
+        $("btnCopyGift").addEventListener("click", function(){
+          var t = "TARJETA DE REGALO\nMariana Aviles Aguirre · Psicóloga\n\nPara: " + (val("g-para") || "—")
+            + "\nDe: " + (val("g-de") || "—")
+            + "\nVálida para: " + val("g-uso")
+            + "\nTienes 2 meses para canjearla — sin prisas, sin olvidos."
+            + (val("g-msg") ? "\n\n\"" + val("g-msg") + "\"" : "");
+          copyText(t, $("giftMsg"), "¡Listo! El texto de tu tarjeta quedó copiado.");
+        });
+
+        /* ---------- Reserva ---------- */
+        function toggleGrupo(){
+          $("grupoField").style.display = (val("b-formato") === "Paquete de amigas") ? "" : "none";
+        }
+        $("b-formato").addEventListener("change", toggleGrupo);
+        toggleGrupo();
+
+        document.querySelectorAll("[data-formato]").forEach(function(link){
+          link.addEventListener("click", function(){
+            $("b-formato").value = link.getAttribute("data-formato");
+            toggleGrupo();
+          });
+        });
+
+        document.querySelectorAll(".chips").forEach(function(group){
+          group.addEventListener("click", function(e){
+            var btn = e.target.closest(".chip");
+            if(!btn) return;
+            btn.setAttribute("aria-pressed", btn.getAttribute("aria-pressed") === "true" ? "false" : "true");
+          });
+        });
+        function picked(id){
+          var out = [];
+          document.querySelectorAll("#" + id + " .chip[aria-pressed='true']").forEach(function(c){ out.push(c.textContent.trim()); });
+          return out;
+        }
+        var lastBookText = "";
+        $("btnBook").addEventListener("click", function(){
+          var days = picked("dayChips"), times = picked("timeChips");
+          var lines = [
+            "Hola Mariana, quiero reservar.",
+            "",
+            "Nombre: " + (val("b-nombre") || "—"),
+            "Formato: " + val("b-formato")
+          ];
+          if (val("b-formato") === "Paquete de amigas") lines.push("Grupo: " + val("b-grupo"));
+          lines.push("Modalidad: " + val("b-modalidad"));
+          lines.push("Días que me funcionan: " + (days.length ? days.join(", ") : "los que tengas disponibles"));
+          lines.push("Horario preferido: " + (times.length ? times.join(", ") : "el que esté disponible"));
+          if (val("b-nota")) lines.push("Nota: " + val("b-nota"));
+          lines.push("", "¿Me confirmas horario y precio? ¡Gracias!");
+          lastBookText = lines.join("\n");
+          var out = $("bookOut");
+          out.textContent = lastBookText;
+          out.classList.add("show");
+          $("btnCopyBook").style.display = "";
+          $("bookMsg").textContent = "Tu mensaje está listo: cópialo y envíaselo a Mariana por su medio de contacto.";
+        });
+        $("btnCopyBook").addEventListener("click", function(){
+          if(lastBookText) copyText(lastBookText, $("bookMsg"), "¡Listo! Mensaje de reserva copiado.");
+        });
+      })();
+    </script>
+  </body>
+</html>
